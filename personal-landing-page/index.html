@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feriel - Développeuse Frontend</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="name-box">
+          <h1>Feriel</h1>
+        </div>
+        <div class="title-box">
+          <h2>
+            Développeuse Frontend passionnée par les interfaces modernes et
+            élégantes
+          </h2>
+        </div>
+        <button onclick="scrollToProjects()">Voir mes projets</button>
+      </div>
+      <div class="hero-decor"></div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects" id="projects">
+      <h3>Mes projets</h3>
+      <div class="project-cards">
+        <div class="card">✨ Projet 1</div>
+        <div class="card">✨ Projet 2</div>
+        <div class="card">✨ Projet 3</div>
+      </div>
+    </section>
+
+    <script>
+      function scrollToProjects() {
+        document
+          .getElementById("projects")
+          .scrollIntoView({ behavior: "smooth" });
+      }
+    </script>
+  </body>
+</html>
